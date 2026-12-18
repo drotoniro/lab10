@@ -1,0 +1,118 @@
+.card {
+  flex: 1 1 280px;
+  max-width: calc(50% - 10px);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.card:hover {
+  border-color: rgba(34, 184, 207, 0.45);
+  transform: translateY(-2px);
+}
+
+.mediaLink {
+  display: block;
+  aspect-ratio: 4 / 3;
+  background-color: #0e131f;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.body {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.titleLink {
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.titleLink:hover .title {
+  color: var(--accent);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  line-height: 1.25;
+  transition: color var(--transition-fast);
+}
+
+.stockIn {
+  color: var(--success);
+  font-size: var(--text-sm);
+}
+
+.stockOut {
+  color: var(--amber);
+  font-size: var(--text-sm);
+}
+
+.bottom {
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.price {
+  font-size: var(--text-heading);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.addBtn {
+  padding: 9px 14px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent);
+  color: var(--text-on-accent);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.addBtn:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.addBtn:disabled {
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .card {
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+}
