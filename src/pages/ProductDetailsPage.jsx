@@ -37,7 +37,7 @@ function ProductDetailsPage() {
 
     return () => controller.abort();
   }, [id, reloadKey]);
-
+//
   const handleBack = () => {
     if (location.state?.from) {
       navigate(location.state.from);
@@ -49,7 +49,7 @@ function ProductDetailsPage() {
       navigate('/');
     }
   };
-
+//
   const handleImageError = (e) => {
     e.currentTarget.onerror = null;
     e.currentTarget.src = '/placeholder.svg';

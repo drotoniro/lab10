@@ -24,7 +24,7 @@ function HomePage() {
 
   const trimmedQuery = searchQuery.trim();
   const debouncedQuery = useDebounce(trimmedQuery, 300);
-
+//
   useEffect(() => {
     const controller = new AbortController();
     setStatus('loading');
@@ -43,7 +43,7 @@ function HomePage() {
 
     return () => controller.abort();
   }, [debouncedQuery, reloadKey]);
-
+//
   const priceErrors = useMemo(
     () => validatePriceRange(minPrice, maxPrice),
     [minPrice, maxPrice]
