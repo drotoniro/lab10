@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540">
+  <rect width="720" height="540" fill="#121826" />
+  <rect x="28" y="28" width="664" height="484" rx="12" fill="none" stroke="#22b8cf" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 8" />
+  <circle cx="360" cy="230" r="46" fill="none" stroke="#22b8cf" stroke-width="2.5" />
+  <path d="M342 230h36M360 212v36" stroke="#22b8cf" stroke-width="2.5" stroke-linecap="round" />
+  <text x="360" y="316" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">Изображение недоступно</text>
+  <text x="360" y="346" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#94a3b8">CoreRig Hardware</text>
+</svg>
